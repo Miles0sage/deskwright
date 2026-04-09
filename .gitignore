@@ -1,0 +1,8 @@
+__pycache__/
+*.egg-info/
+dist/
+build/
+*.pyc
+.eggs/
+screenshot*.png
+window*.png

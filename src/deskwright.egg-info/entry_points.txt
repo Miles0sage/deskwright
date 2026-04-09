@@ -1,2 +1,0 @@
-[console_scripts]
-deskwright = deskwright.tools.mcp_server:main
